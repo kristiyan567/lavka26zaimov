@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моята лавка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏪 МОЯТА ЛАВКА</h1>
+    <p>Всичко вкусно на едно място!</p>
+</header>
+
+<nav>
+    <a href="#home">Начало</a>
+    <a href="#products">Продукти</a>
+    <a href="#cart">Количка 🛒</a>
+</nav>
+
+<section id="home">
+    <h2>Добре дошли в нашата лавка!</h2>
+    <p>Изберете любимите си продукти и направете поръчка!</p>
+</section>
+
+<section id="products">
+    <h2>🛍️ Нашите продукти</h2>
+    <div id="productList" class="products"></div>
+</section>
+
+<section id="cart">
+    <h2>🛒 Вашата количка</h2>
+
+    <div id="cartItems">Количката е празна.</div>
+
+    <h3>Общо: <span id="total">0.00</span> лв.</h3>
+
+    <h2>📝 Данни за доставка</h2>
+
+    <input type="text" id="customerName"
+        placeholder="Вашето име">
+
+    <input type="tel" id="customerPhone"
+        placeholder="Вашият телефон">
+
+    <input type="text" id="customerAddress"
+        placeholder="Вашият адрес">
+
+    <button onclick="checkout()">ПОТВЪРДИ ПОРЪЧКАТА</button>
+</section>
+
+<section id="receipt" hidden>
+    <div class="receipt-paper">
+        <h2>🏪 МОЯТА ЛАВКА</h2>
+        <h3>БЕЛЕЖКА ЗА ПОРЪЧКА</h3>
+
+        <div id="receiptContent"></div>
+
+        <button onclick="window.print()">
+            🖨️ Отпечатай бележката
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 МОЯТА ЛАВКА</p>
+    <p>Изработено с HTML, CSS и JavaScript</p>
+</footer>
+
+<script src="js.js"></script>
+</body>
+</html>
